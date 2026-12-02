@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "runitive"
+version = "0.0.0"
+description = "Official Python SDK for Runitive: AI primitives for modern software."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Coadite" }]
+requires-python = ">=3.9"
+keywords = ["runitive", "ai", "extract", "classify", "decide"]
+classifiers = ["Development Status :: 1 - Planning"]
+
+[project.urls]
+Homepage = "https://runitive.com"
